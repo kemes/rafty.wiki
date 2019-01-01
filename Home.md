@@ -1,4 +1,7 @@
 ### ToDo
+- Manual steering
+- Introduction video
+- Installation instructions
 - Set heading (compass (+GPS) )
 - GPS Waypoints
 - Trolling motor speed control support
